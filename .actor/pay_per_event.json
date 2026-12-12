@@ -1,0 +1,12 @@
+{
+  "tool-call": {
+    "eventTitle": "Standard MCP tool call",
+    "eventDescription": "Flat fee for resolving SEC company filings or running an EFTS Form D / 8-K / S-1 full-text search.",
+    "eventPriceUsd": 0.05
+  },
+  "batch-analysis": {
+    "eventTitle": "Multi-period XBRL financials or Form 4 XML insider report",
+    "eventDescription": "Fee for normalizing multi-period GAAP XBRL financial ratios or parsing multiple Form 4 XML insider filings.",
+    "eventPriceUsd": 0.15
+  }
+}

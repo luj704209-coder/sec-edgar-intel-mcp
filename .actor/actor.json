@@ -1,0 +1,31 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "sec-edgar-intel-mcp",
+  "title": "SEC EDGAR XBRL, Form 4 Insiders & Form D Startup Filings MCP",
+  "description": "Stateless Pay-Per-Event MCP server querying official SEC EDGAR JSON & XML APIs for XBRL financials (10-K/10-Q), Form 4 insider buys/sells, and Form D / 8-K / S-1 full-text search.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 256,
+  "usesStandbyMode": true,
+  "meta": {
+    "templateId": "ts-mcp-empty",
+    "generatedBy": "Antigravity with Gemini 3 Pro"
+  },
+  "inputSchema": {
+    "title": "Actor input schema",
+    "description": "Standby MCP Server configuration",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {},
+    "required": []
+  },
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "webServerMcpPath": "/mcp"
+}
